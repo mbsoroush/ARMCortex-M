@@ -1,4 +1,4 @@
-# 🔌 ARM Cortex-M — Embedded Systems Exercises
+# 🔌 ARM Cortex-M 
 
 A collection of seven hands-on embedded exercises for the **STM32F103C8T6** (ARM Cortex-M3). Each exercise is configured with **STM32CubeMX**, programmed in C with the STM32 HAL (built in **Keil uVision 5**), and tested in a **Proteus 8** simulation. Together they build up from simple GPIO output to timers, interrupts, and the ADC.
 
@@ -8,7 +8,7 @@ A collection of seven hands-on embedded exercises for the **STM32F103C8T6** (ARM
 ![Keil](https://img.shields.io/badge/IDE-Keil%20uVision%205-00A98F?style=flat-square)
 ![Proteus](https://img.shields.io/badge/Simulation-Proteus%208-6A5ACD?style=flat-square)
 
-## 📚 Exercises
+## Exercises
 
 | Folder | Exercise | What it does | Concepts |
 |--------|----------|--------------|----------|
@@ -20,7 +20,7 @@ A collection of seven hands-on embedded exercises for the **STM32F103C8T6** (ARM
 | [`06-adc-voltage-threshold`](06-adc-voltage-threshold) | ADC voltage threshold | Reads an analog input on `PA0` (12-bit ADC, 3.3 V reference) and switches an output on `PA1` when the voltage exceeds 2.0 V. | ADC polling, voltage conversion |
 | [`07-frequency-counter`](07-frequency-counter) | Frequency counter | Counts external pulses on `PA0` with **TIM2** (external clock mode) over a 1-second gate set by **TIM1**, then shows `Freq = N` on the LCD. | Timers, timer interrupts, external clock mode |
 
-## ⚙️ Hardware & Tools
+## Hardware & Tools
 
 - **Microcontroller:** STM32F103C8T6 (ARM Cortex-M3, ARMv7-M)
 - **Configuration & code generation:** STM32CubeMX
@@ -28,7 +28,7 @@ A collection of seven hands-on embedded exercises for the **STM32F103C8T6** (ARM
 - **Simulation:** Proteus 8
 - **Peripherals used:** GPIO, EXTI, ADC1, TIM1, TIM2, 16x2 character LCD, 7-segment displays, LEDs, push buttons, stepper motor
 
-## 📁 Repository Structure
+## Repository Structure
 
 Every exercise folder follows the same layout:
 
@@ -42,7 +42,7 @@ NN-exercise-name/
 
 > **Note:** Only the files above are included. The CubeMX-generated support files (HAL drivers, `Core/` sources, and the LCD library used by exercises 03, 04 and 07) are not part of this repository. To rebuild an exercise from source, open its `.ioc` in STM32CubeMX, regenerate the project, and add `main.c` and your LCD driver.
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Run the simulation (quickest)
 
@@ -66,3 +66,7 @@ NN-exercise-name/
 - Measuring frequency with timers in external clock mode
 - Interfacing character LCDs, 7-segment displays, and stepper motors
 - Simulation-based testing of embedded firmware before touching real hardware
+
+## License
+
+This project is licensed under the GNU General Public License v3.0 (GPL-3.0). See the [LICENSE](LICENSE) file for details.
