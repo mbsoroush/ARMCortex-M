@@ -57,7 +57,7 @@ NN-exercise-name/
 3. Replace the generated `main.c` with the one from this repository (and add the LCD driver for exercises 03, 04 and 07).
 4. Build the project to produce a `.hex`, then load it into the Proteus microcontroller.
 
-## 🧠 What You'll Learn
+## What You'll Learn
 
 - Configuring an STM32 in CubeMX: pins, clock tree, NVIC, timers, and ADC
 - Controlling GPIO through the HAL and directly through registers
